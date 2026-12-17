@@ -57,7 +57,7 @@ Cada mensaje tiene su propio interruptor, su texto, su cuándo y, opcionalmente,
 ## Uso paso a paso
 
 1. **Dónde está.** Los **mensajes automáticos** se gestionan en **Ajustes → «Mensajes automáticos»** del **modo sencillo**; en modo completo no tienen pantalla y se manejan por la [API](#api). La lista de **miembros en riesgo** aparece en **Alumnos** (modo sencillo) y en **Administración → Usuarios** (`/admin/users`), con su pantalla completa en `/admin/users/at-risk`.
-2. Empieza por una **plantilla** (**«Activar»**): se activa con un clic y se puede cambiar cuando quieras. O pulsa **«Escribir uno»** para crear el tuyo: elige cuándo se envía, escribe el mensaje, pulsa una variable para añadirla y decide si también va por correo.
+2. Empieza por una **plantilla** (**«Activar»**): se abre para que la revises y la cambies, y no se envía nada hasta que pulsas **«Guardar y activar»**. O pulsa **«Escribir uno»** para crear el tuyo: elige cuándo se envía, escribe el mensaje, pulsa una variable para añadirla y decide si también va por correo.
 3. Cada mensaje enseña sus métricas: **enviados, leídos y respondidos**, y cuántos están **en cola**. Se apaga y se enciende sin borrarlo; **«Borrar»** no toca lo que ya se envió (se queda en las conversaciones).
 4. **Miembros en riesgo**: filtra por motivo — **sin entrar** (por defecto, 14 días o más, ajustable), **pagaron y no empezaron** o **a medias** en un curso — y busca por nombre o correo. Con **«Escribir»** les mandas un mensaje directo tuyo (con plantilla de partida, editable) y con **«Añadir a recuperación»** reciben el mensaje de recuperación respetando horario y límite de uno al día (si aún no lo tienes activado, la pantalla te ofrece **«Activar recuperación»**).
 

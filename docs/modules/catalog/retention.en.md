@@ -57,7 +57,7 @@ Each message has its own switch, text, timing and, optionally, "Send also by ema
 ## Step by step
 
 1. **Where it lives.** **Automated messages** are managed under **Settings → "Mensajes automáticos"** in **simple mode**; in full mode they have no screen and are handled through the [API](#api). The **at-risk members** list appears in **Students** (simple mode) and in **Administration → Users** (`/admin/users`), with its full screen at `/admin/users/at-risk`.
-2. Start with a **template** (**"Activar"**): it switches on with one click and you can change it whenever you like. Or press **"Escribir uno"** to create your own: choose when it is sent, write the message, click a variable to add it and decide whether it also goes by email.
+2. Start with a **template** (**"Activar"**): it opens for you to review and change, and nothing is sent until you press **"Guardar y activar"**. Or press **"Escribir uno"** to create your own: choose when it is sent, write the message, click a variable to add it and decide whether it also goes by email.
 3. Each message shows its metrics: **sent, read and replied**, and how many are **queued**. It can be switched off and on without deleting it; **"Borrar"** does not touch what was already sent (it stays in the conversations).
 4. **At-risk members**: filter by reason — **not coming in** (by default 14 days or more, adjustable), **paid but have not started** or **stalled** in a course — and search by name or email. **"Escribir"** sends them a direct message from you (with a starting template you can edit) and **"Añadir a recuperación"** gives them the recovery message, respecting the sending hours and the one-a-day limit (if you have not switched it on yet, the screen offers **"Activar recuperación"**).
 
